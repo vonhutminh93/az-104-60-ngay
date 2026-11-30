@@ -12,12 +12,27 @@ const PHASES = [
 ];
 const WEIGHT_MID = { 1: 22.5, 2: 17.5, 3: 22.5, 4: 17.5, 5: 12.5 };
 const DAYS = (window.DAYS || []).sort((a, b) => a.day - b.day);
+// Gộp lab chi tiết (window.LABS) đè lab rút gọn ngay lúc nạp
+if (window.LABS) DAYS.forEach(d => { if (window.LABS[d.day]) d.lab = window.LABS[d.day]; });
 const STORE_KEY = 'az104_progress_v1';
 const done = new Set(JSON.parse(localStorage.getItem(STORE_KEY) || '[]'));
 const save = () => localStorage.setItem(STORE_KEY, JSON.stringify([...done]));
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Cho phép 1 số tag định dạng an toàn; mọi token khác (vd placeholder <st>, <IP>) giữ nguyên dạng chữ.
+const ALLOW_TAGS = new Set(['b', 'i', 'em', 'strong', 'code', 'u', 'small', 'mark', 'sub', 'sup', 'br', 'a']);
+function rich(s) {
+    let out = String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    out = out.replace(/&lt;(\/?)([a-z0-9]+)((?:\s.*?)?)&gt;/gi, (m, slash, tag, rest) => {
+        const t = tag.toLowerCase();
+        if (!ALLOW_TAGS.has(t)) return m; // placeholder / tag lạ → hiển thị nguyên văn
+        if (slash) return `</${t}>`;
+        if (t === 'a') return `<a${rest || ''} rel="noopener noreferrer">`;
+        return `<${t}${rest || ''}>`;
+    });
+    return out;
+}
 const typeLabel = { lesson: 'Bài học', quiz: '🔁 Quiz', lab: '🧪 Lab' };
 const phaseOf = d => PHASES[d.phase];
 // bỏ emoji dẫn đầu (🔁/🧪) an toàn với surrogate pair
@@ -110,8 +125,8 @@ function buildOverview() {
 /* ---------- day rendering ---------- */
 function renderTable(t) {
     return `<div class="tbl-wrap"><table class="tbl">
-    <thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
-    <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+    <thead><tr>${t.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>
+    <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${rich(c)}</td>`).join('')}</tr>`).join('')}</tbody>
   </table></div>`;
 }
 function renderCommands(cmds) {
@@ -119,6 +134,54 @@ function renderCommands(cmds) {
     <div class="cmd-label">${esc(c.label)}<button class="cmd-copy" data-cmd="${i}">copy</button></div>
     <pre class="cmd" id="cmd-${i}">${esc(c.code)}</pre>
   </div>`).join('');
+}
+
+/* Lab chi tiết — hỗ trợ định dạng mới (tasks/checklist/cleanup) và cũ (steps) */
+function renderLab(d, n) {
+    const lab = d.lab;
+    if (!lab) return '';
+    if (!lab.tasks) {
+        return `<div class="card"><h2><span class="h-ico">🧪</span>Lab: ${esc(lab.title)}</h2>
+    <ol class="lab-steps">${lab.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`;
+    }
+    const cid = (ti, ci) => `labcmd-${n}-${ti}-${ci}`;
+    let h = `<div class="card"><h2><span class="h-ico">🧪</span>Lab thực hành: ${esc(lab.title)}</h2>`;
+    if (lab.intro) h += `<div class="lab-intro">${rich(lab.intro)}</div>`;
+    if (lab.prereq) h += `<div class="lab-sub">Cần chuẩn bị</div><ul class="lab-do">${lab.prereq.map(p => `<li>${rich(p)}</li>`).join('')}</ul>`;
+    lab.tasks.forEach((t, ti) => {
+        h += `<div class="lab-task">
+      <div class="lab-task-head">
+        <span class="lab-task-num">${ti + 1}</span>
+        <span class="lab-task-title">${esc(t.t)}</span>
+        ${t.time ? `<span class="lab-task-time">⏱ ${esc(t.time)}</span>` : ''}
+      </div>
+      <div class="lab-task-body">`;
+        if (t.desc) h += `<p>${rich(t.desc)}</p>`;
+        if (t.do?.length) h += `<div class="lab-sub">Việc cần làm</div><ul class="lab-do">${t.do.map(x => `<li>${rich(x)}</li>`).join('')}</ul>`;
+        if (t.cmds?.length) {
+            h += `<div class="lab-sub">Lệnh chạy thử</div>`;
+            t.cmds.forEach((c, ci) => {
+                h += `<div class="lab-cmd"><span class="lab-cmd-name">${esc(c.label)}</span>
+          <button class="cmd-copy" data-labcmd="${cid(ti, ci)}">copy</button></div>
+          <pre class="lab-code" id="${cid(ti, ci)}">${esc(c.code)}</pre>`;
+            });
+        }
+        if (t.expect) h += `<div class="lab-expect"><b>KẾT QUẢ CẦN THẤY</b>${rich(t.expect)}</div>`;
+        if (t.warn) h += `<div class="lab-warn"><b>LƯU Ý / HAY GẶP LỖI</b>${rich(t.warn)}</div>`;
+        h += `</div></div>`;
+    });
+    if (lab.checklist?.length) {
+        h += `<div class="lab-sub">Tự kiểm tra — tick khi bạn tận mắt thấy điều này</div>
+      <div class="lab-progress-hint"><span id="labTickInfo-${n}"></span></div>`;
+        lab.checklist.forEach((c, i) => {
+            h += `<label class="lab-check" data-lcheck="${i}"><input type="checkbox" data-lc="${i}"/><span>${rich(c)}</span></label>`;
+        });
+    }
+    if (lab.cleanup?.length) {
+        h += `<div class="lab-cleanup"><h4>🧹 Dọn dẹp sau lab (nên làm — tránh tiền chạy ngầm)</h4>
+      <ol>${lab.cleanup.map(c => `<li>${rich(c)}</li>`).join('')}</ol></div>`;
+    }
+    return h + `</div>`;
 }
 
 function openDay(n) {
@@ -147,9 +210,9 @@ function openDay(n) {
 
     (d.sections || []).forEach(s => {
         html += `<div class="card"><h2>${esc(s.h)}</h2>`;
-        (s.body || []).forEach(b => html += `<p>${b}</p>`);
+        (s.body || []).forEach(b => html += `<p>${rich(b)}</p>`);
         if (s.table) html += renderTable(s.table);
-        (s.body2 || []).forEach(b => html += `<p>${b}</p>`);
+        (s.body2 || []).forEach(b => html += `<p>${rich(b)}</p>`);
         html += `</div>`;
     });
 
@@ -157,18 +220,17 @@ function openDay(n) {
         html += `<div class="card"><h2><span class="h-ico">🔁</span>Tự trả lời trước — bấm chọn đáp án để kiểm tra</h2>
       <p style="color:var(--dim);font-size:13.5px">Điểm của bạn được tính ở cuối. Sai câu nào, mở lại ngày tương ứng học nhé.</p></div>`;
         html += d.quiz.map((q, qi) => `<div class="quiz-card" data-qi="${qi}">
-      <div class="quiz-q"><span class="q-num">CÂU ${qi + 1}/${d.quiz.length}</span>${esc(q.q)}</div>
-      <div class="quiz-opts">${q.opts.map((o, oi) => `<button class="quiz-opt" data-oi="${oi}">${String.fromCharCode(65 + oi)}. ${esc(o)}</button>`).join('')}</div>
-      <div class="quiz-why hidden">${esc(q.why)}</div>
+      <div class="quiz-q"><span class="q-num">CÂU ${qi + 1}/${d.quiz.length}</span>${rich(q.q)}</div>
+      <div class="quiz-opts">${q.opts.map((o, oi) => `<button class="quiz-opt" data-oi="${oi}">${String.fromCharCode(65 + oi)}. ${rich(o)}</button>`).join('')}</div>
+      <div class="quiz-why hidden">${rich(q.why)}</div>
     </div>`).join('');
         html += `<div class="card quiz-score hidden" id="quizScore"></div>`;
     }
 
     if (d.commands?.length) html += `<div class="card"><h2><span class="h-ico">⌨</span>Lệnh & cấu hình mẫu</h2>${renderCommands(d.commands)}</div>`;
     if (d.examTips?.length) html += `<div class="card"><h2><span class="h-ico">⚠</span>Bẫy đề thi — nhớ kỹ!</h2>
-    <ul class="tips-list">${d.examTips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`;
-    if (d.lab) html += `<div class="card"><h2><span class="h-ico">🧪</span>Lab: ${esc(d.lab.title)}</h2>
-    <ol class="lab-steps">${d.lab.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`;
+    <ul class="tips-list">${d.examTips.map(t => `<li>${rich(t)}</li>`).join('')}</ul></div>`;
+    html += renderLab(d, n);
     if (d.links?.length) html += `<div class="card"><h2><span class="h-ico">📚</span>Đọc thêm (Microsoft Learn)</h2>
     <ul class="links-list">${d.links.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('')}</ul></div>`;
 
@@ -192,11 +254,37 @@ function openDay(n) {
         b.textContent = done.has(n) ? '✓ Đã học xong' : '✓ Đánh dấu đã học';
     });
     v.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => openDay(+b.dataset.go)));
-    v.querySelectorAll('.cmd-copy').forEach(b => b.addEventListener('click', async () => {
-        try { await navigator.clipboard.writeText(v.querySelector('#cmd-' + b.dataset.cmd).textContent); b.textContent = 'đã copy ✓'; }
+    v.querySelectorAll('.cmd-copy').forEach(b => b.addEventListener('click', async (e) => {
+        e.preventDefault();
+        const sel = b.dataset.labcmd ? '#' + b.dataset.labcmd : '#cmd-' + b.dataset.cmd;
+        const pre = v.querySelector(sel);
+        if (!pre) return;
+        try { await navigator.clipboard.writeText(pre.textContent); b.textContent = 'đã copy ✓'; }
         catch { b.textContent = 'lỗi'; }
         setTimeout(() => b.textContent = 'copy', 1500);
     }));
+
+    // lab checklist tick + lưu theo ngày
+    const labKey = 'az104_lab_' + n;
+    const ticked = new Set(JSON.parse(localStorage.getItem(labKey) || '[]'));
+    const info = v.querySelector('#labTickInfo-' + n);
+    const boxes = [...v.querySelectorAll('.lab-check')];
+    const updInfo = () => {
+        if (!info) return;
+        const c = boxes.filter(b => b.classList.contains('checked')).length;
+        info.textContent = boxes.length ? `Đã tick ${c}/${boxes.length} mục — lab chỉ tính là xong khi đủ` : '';
+    };
+    boxes.forEach(lb => {
+        const i = +lb.dataset.lcheck, inp = lb.querySelector('input');
+        if (ticked.has(i)) { lb.classList.add('checked'); inp.checked = true; }
+        inp.addEventListener('change', () => {
+            inp.checked ? ticked.add(i) : ticked.delete(i);
+            lb.classList.toggle('checked', inp.checked);
+            localStorage.setItem(labKey, JSON.stringify([...ticked]));
+            updInfo();
+        });
+    });
+    updInfo();
 
     // quiz logic
     if (d.type === 'quiz' && d.quiz) {
@@ -252,7 +340,11 @@ function dayText(d) {
     const parts = [d.title, d.summary, ...(d.goals || []), ...(d.examTips || [])];
     (d.sections || []).forEach(s => { parts.push(s.h, ...(s.body || []), ...(s.body2 || [])); if (s.table) parts.push(...s.table.head, ...s.table.rows.flat()); });
     (d.commands || []).forEach(c => parts.push(c.label, c.code));
-    if (d.lab) parts.push(d.lab.title, ...d.lab.steps);
+    if (d.lab) {
+        parts.push(d.lab.title, d.lab.intro || '', ...(d.lab.prereq || []), ...(d.lab.cleanup || []), ...(d.lab.checklist || []));
+        (d.lab.tasks || []).forEach(t => parts.push(t.t, t.desc || '', ...(t.do || []), ...(t.cmds || []).map(c => c.label + ' ' + c.code), t.expect || '', t.warn || ''));
+        (d.lab.steps || []).forEach(s => parts.push(s));
+    }
     return parts.join(' \n ').replace(/<[^>]+>/g, '');
 }
 function doSearch(qRaw) {
