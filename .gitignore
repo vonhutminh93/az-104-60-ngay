@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Artefact nặng của pipeline video — KHÔNG đẩy lên GitHub
+.frames/
+*.mp4
+audio/
+preview/
+node_modules/
+
+# Hệ điều hành / editor
+Thumbs.db
+.DS_Store
+*.log

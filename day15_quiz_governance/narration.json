@@ -1,0 +1,95 @@
+{
+    "video_in": "day15.mp4",
+    "video_out": "day15_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Ngày mười lăm — quiz chốt governance! Năm câu nha."
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "Câu một: Contributor có gán quyền cho người khác được không?"
+        },
+        {
+            "start": 9.4,
+            "next": 13.1,
+            "text": "Đáp án: không — cần Owner hoặc User Access Admin."
+        },
+        {
+            "start": 13.2,
+            "next": 17.1,
+            "text": "Câu hai: chặn tạo vi em sai size, dùng effect gì?"
+        },
+        {
+            "start": 17.2,
+            "next": 21.5,
+            "text": "Đáp án: Deny — chặn ngay từ lúc tạo."
+        },
+        {
+            "start": 21.6,
+            "next": 24.1,
+            "text": "Audit chỉ ghi sổ, không chặn đâu nha."
+        },
+        {
+            "start": 24.2,
+            "next": 28.1,
+            "text": "Câu ba: lock nào vẫn cho sửa nhưng cấm xoá?"
+        },
+        {
+            "start": 28.2,
+            "next": 32.1,
+            "text": "Đáp án: CanNotDelete."
+        },
+        {
+            "start": 32.2,
+            "next": 35.1,
+            "text": "ReadOnly là cấm cả sửa lẫn xoá."
+        },
+        {
+            "start": 35.2,
+            "next": 39.1,
+            "text": "Câu bốn: tag dán ở a rờ gi có tự xuống tài nguyên không?"
+        },
+        {
+            "start": 39.2,
+            "next": 43.1,
+            "text": "Đáp án: không — phải dùng policy để ép."
+        },
+        {
+            "start": 43.2,
+            "next": 46.1,
+            "text": "Lock thì có kế thừa, tag thì không — nhớ nhé!"
+        },
+        {
+            "start": 46.2,
+            "next": 50.1,
+            "text": "Câu năm: vượt một trăm phần trăm budget thì Azure làm gì?"
+        },
+        {
+            "start": 50.2,
+            "next": 54.1,
+            "text": "Đáp án: chỉ gửi alert — tiền vẫn tính."
+        },
+        {
+            "start": 54.2,
+            "next": 57.1,
+            "text": "Budget không phải cái phanh chi tiêu nha."
+        },
+        {
+            "start": 57.2,
+            "next": 60.9,
+            "text": "Dưới bốn câu thì ôn lại ngày tám tới mười bốn nha."
+        },
+        {
+            "start": 61.0,
+            "next": 63.8,
+            "text": "Mai lab tổng hợp — rồi sang Storage!"
+        }
+    ]
+}

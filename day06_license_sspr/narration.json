@@ -1,0 +1,90 @@
+{
+    "video_in": "day06.mp4",
+    "video_out": "day06_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Chào bạn, ngày thứ sáu! Chuyện license và quên mật khẩu."
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "License quyết định user dùng được tính năng gì."
+        },
+        {
+            "start": 9.4,
+            "next": 13.1,
+            "text": "Free, pi oăn, pi tu — càng cao càng nhiều đồ chơi."
+        },
+        {
+            "start": 13.2,
+            "next": 17.1,
+            "text": "Pi oăn mở khóa: dynamic group và ét ét pi a."
+        },
+        {
+            "start": 17.2,
+            "next": 21.5,
+            "text": "Gán license theo group — hôm qua mình học rồi đó."
+        },
+        {
+            "start": 21.6,
+            "next": 26.1,
+            "text": "Giờ tới ét ét pi a: user tự reset mật khẩu, khỏi gọi ai ti."
+        },
+        {
+            "start": 26.2,
+            "next": 30.1,
+            "text": "Ai ti đỡ ngàn cuộc gọi anh ơi em quên mật khẩu."
+        },
+        {
+            "start": 30.2,
+            "next": 33.1,
+            "text": "Bật cho một nhóm, hoặc tất cả."
+        },
+        {
+            "start": 33.2,
+            "next": 37.5,
+            "text": "Bước một: user bấm quên mật khẩu ở màn đăng nhập."
+        },
+        {
+            "start": 37.6,
+            "next": 41.9,
+            "text": "Bước hai: xác minh — email, ét ét em, app."
+        },
+        {
+            "start": 42.0,
+            "next": 46.3,
+            "text": "Cấu hình yêu cầu một hoặc hai phương thức."
+        },
+        {
+            "start": 46.4,
+            "next": 51.1,
+            "text": "Bước ba: đặt mật khẩu mới — xong, tự vào làm việc."
+        },
+        {
+            "start": 51.2,
+            "next": 54.9,
+            "text": "Exam tip: ét ét pi a khác em ép ây — đừng nhầm nha."
+        },
+        {
+            "start": 55.0,
+            "next": 57.9,
+            "text": "Reset là lấy lại quyền vào, em ép ây là bảo vệ thêm."
+        },
+        {
+            "start": 58.0,
+            "next": 61.1,
+            "text": "Mai có quiz năm câu ôn En-tra nha!"
+        },
+        {
+            "start": 61.2,
+            "next": 63.8,
+            "text": "Hẹn bạn ngày mai!"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+[
+    "Ngày mười lăm — quiz chốt governance! Năm câu nha.",
+    "Câu một: Contributor có gán quyền cho người khác được không?",
+    "Đáp án: không — cần Owner hoặc User Access Admin.",
+    "Câu hai: chặn tạo vi em sai size, dùng effect gì?",
+    "Đáp án: Deny — chặn ngay từ lúc tạo.",
+    "Audit chỉ ghi sổ, không chặn đâu nha.",
+    "Câu ba: lock nào vẫn cho sửa nhưng cấm xoá?",
+    "Đáp án: CanNotDelete.",
+    "ReadOnly là cấm cả sửa lẫn xoá.",
+    "Câu bốn: tag dán ở a rờ gi có tự xuống tài nguyên không?",
+    "Đáp án: không — phải dùng policy để ép.",
+    "Lock thì có kế thừa, tag thì không — nhớ nhé!",
+    "Câu năm: vượt một trăm phần trăm budget thì Azure làm gì?",
+    "Đáp án: chỉ gửi alert — tiền vẫn tính.",
+    "Budget không phải cái phanh chi tiêu nha.",
+    "Dưới bốn câu thì ôn lại ngày tám tới mười bốn nha.",
+    "Mai lab tổng hợp — rồi sang Storage!"
+]

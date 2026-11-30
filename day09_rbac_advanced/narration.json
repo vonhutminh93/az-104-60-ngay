@@ -1,0 +1,90 @@
+{
+    "video_in": "day09.mp4",
+    "video_out": "day09_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Chào bạn, ngày thứ chín! Built-in role không vừa ý? Tự may!"
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "Ví dụ: chỉ cho khởi động lại vi em, không cho xoá."
+        },
+        {
+            "start": 9.4,
+            "next": 13.1,
+            "text": "Reader thiếu, Contributor thừa — cần custom role."
+        },
+        {
+            "start": 13.2,
+            "next": 17.1,
+            "text": "Custom role viết bằng gi-xơn, có ba phần chính."
+        },
+        {
+            "start": 17.2,
+            "next": 21.5,
+            "text": "Actions: những gì được làm — ví dụ restart vi em."
+        },
+        {
+            "start": 21.6,
+            "next": 26.1,
+            "text": "NotActions: những gì bị trừ ra khỏi Actions."
+        },
+        {
+            "start": 26.2,
+            "next": 30.1,
+            "text": "AssignableScopes: nơi role này được đem gán."
+        },
+        {
+            "start": 30.2,
+            "next": 33.1,
+            "text": "Clone từ role có sẵn rồi sửa — nhanh nhất."
+        },
+        {
+            "start": 33.2,
+            "next": 37.5,
+            "text": "Giờ tới deny assignment: lệnh cấm cứng."
+        },
+        {
+            "start": 37.6,
+            "next": 41.9,
+            "text": "An có Contributor — nhưng bị deny xoá storage."
+        },
+        {
+            "start": 42.0,
+            "next": 46.3,
+            "text": "Kết quả: làm được mọi thứ, trừ xoá storage."
+        },
+        {
+            "start": 46.4,
+            "next": 51.1,
+            "text": "Deny luôn thắng allow — kể cả Owner bị chặn."
+        },
+        {
+            "start": 51.2,
+            "next": 54.9,
+            "text": "Exam tip: NotActions không phải lệnh cấm!"
+        },
+        {
+            "start": 55.0,
+            "next": 57.9,
+            "text": "Role khác cấp quyền thì NotActions không chặn được."
+        },
+        {
+            "start": 58.0,
+            "next": 61.1,
+            "text": "Mai học management groups — cây tổ chức."
+        },
+        {
+            "start": 61.2,
+            "next": 63.8,
+            "text": "Hẹn bạn ngày mai!"
+        }
+    ]
+}

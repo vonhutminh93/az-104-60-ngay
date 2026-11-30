@@ -1,0 +1,90 @@
+{
+    "video_in": "day04.mp4",
+    "video_out": "day04_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Chào bạn, ngày thứ tư! Vào mảng nặng ký nhất: danh tính."
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "En-tra ai đi là dịch vụ quản lý danh tính của Azure."
+        },
+        {
+            "start": 9.4,
+            "next": 13.1,
+            "text": "Mỗi công ty có một tenant — ngôi nhà danh tính riêng."
+        },
+        {
+            "start": 13.2,
+            "next": 17.1,
+            "text": "Tenant gắn với domain, ví dụ cờ-tôn-xô chấm ôn mai-cơ-rô-xốp chấm com."
+        },
+        {
+            "start": 17.2,
+            "next": 21.5,
+            "text": "User nội bộ: nhân viên, tạo trực tiếp trong tenant."
+        },
+        {
+            "start": 21.6,
+            "next": 26.1,
+            "text": "Guest: người ngoài công ty, mời qua email bằng bi tu bi."
+        },
+        {
+            "start": 26.2,
+            "next": 30.1,
+            "text": "Guest dùng tài khoản có sẵn của họ để đăng nhập."
+        },
+        {
+            "start": 30.2,
+            "next": 33.1,
+            "text": "Cùng vào tenant, nhưng nguồn danh tính khác nhau."
+        },
+        {
+            "start": 33.2,
+            "next": 37.5,
+            "text": "Lab: tạo user mới, chỉ cần tên và username."
+        },
+        {
+            "start": 37.6,
+            "next": 41.9,
+            "text": "Username dạng user a còng domain — gọi là diu pi en đó."
+        },
+        {
+            "start": 42.0,
+            "next": 46.3,
+            "text": "Mật khẩu tự sinh, bắt đổi ở lần đăng nhập đầu."
+        },
+        {
+            "start": 46.4,
+            "next": 51.1,
+            "text": "Gán chức danh, phòng ban — sau này làm dynamic group."
+        },
+        {
+            "start": 51.2,
+            "next": 54.9,
+            "text": "Exam tip: guest không cần mật khẩu trong tenant của bạn."
+        },
+        {
+            "start": 55.0,
+            "next": 57.9,
+            "text": "Đề hay hỏi phân biệt user và guest đó nha."
+        },
+        {
+            "start": 58.0,
+            "next": 61.1,
+            "text": "Mai mình học groups — gom user thông minh."
+        },
+        {
+            "start": 61.2,
+            "next": 63.8,
+            "text": "Hẹn bạn ngày mai!"
+        }
+    ]
+}

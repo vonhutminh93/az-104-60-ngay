@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày thứ tám! Phân quyền Azure với a rờ bi ây xi.",
+    "Câu hỏi muôn thuở: ai được làm gì, ở đâu?",
+    "A rờ bi ây xi trả lời bằng đúng ba mảnh ghép.",
+    "Mảnh một: security principal — người, nhóm, hoặc app.",
+    "Mảnh hai: role — gói quyền, ví dụ chỉ được đọc.",
+    "Mảnh ba: scope — phạm vi áp dụng quyền đó.",
+    "Ghép lại: An cộng Reader cộng resource group demo.",
+    "An chỉ đọc được đồ trong nhóm đó, hết.",
+    "Owner: toàn quyền, kể cả gán quyền cho người khác.",
+    "Contributor: làm mọi thứ, trừ gán quyền.",
+    "Reader: chỉ nhìn, không sờ vào được.",
+    "Scope lồng nhau: quyền cấp trên chảy xuống dưới.",
+    "Exam tip: Contributor không gán được quyền cho ai.",
+    "Gán quyền cần Owner hoặc User Access Admin.",
+    "Mai học custom role và deny.",
+    "Hẹn bạn ngày mai!"
+]

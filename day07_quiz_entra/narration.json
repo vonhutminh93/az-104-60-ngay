@@ -1,0 +1,95 @@
+{
+    "video_in": "day07.mp4",
+    "video_out": "day07_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Ngày thứ bảy — quiz time! Năm câu ôn En-tra nha."
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "Câu một: guest đăng nhập bằng danh tính ở đâu?"
+        },
+        {
+            "start": 9.4,
+            "next": 13.1,
+            "text": "Đáp án: danh tính của chính họ — không phải tenant bạn!"
+        },
+        {
+            "start": 13.2,
+            "next": 17.1,
+            "text": "Câu hai: group tự thêm user theo phòng ban là loại gì?"
+        },
+        {
+            "start": 17.2,
+            "next": 21.5,
+            "text": "Đáp án: dynamic membership — nhớ cần pi oăn nha."
+        },
+        {
+            "start": 21.6,
+            "next": 24.1,
+            "text": "Assigned là thêm tay từng người."
+        },
+        {
+            "start": 24.2,
+            "next": 28.1,
+            "text": "Câu ba: muốn user tự reset mật khẩu, bật gì?"
+        },
+        {
+            "start": 28.2,
+            "next": 32.1,
+            "text": "Đáp án: ét ét pi a — tự reset mật khẩu."
+        },
+        {
+            "start": 32.2,
+            "next": 35.1,
+            "text": "Không phải em ép ây đâu nha, đừng nhầm!"
+        },
+        {
+            "start": 35.2,
+            "next": 39.1,
+            "text": "Câu bốn: gán license cho nghìn user nhanh nhất?"
+        },
+        {
+            "start": 39.2,
+            "next": 43.1,
+            "text": "Đáp án: gán theo group — một lần cả nhóm hưởng."
+        },
+        {
+            "start": 43.2,
+            "next": 46.1,
+            "text": "Gán lẻ từng người là cách chậm nhất."
+        },
+        {
+            "start": 46.2,
+            "next": 50.1,
+            "text": "Câu năm: username dạng user a còng domain gọi là gì?"
+        },
+        {
+            "start": 50.2,
+            "next": 54.1,
+            "text": "Đáp án: diu pi en — user principal name."
+        },
+        {
+            "start": 54.2,
+            "next": 57.1,
+            "text": "Đây là thứ user gõ khi đăng nhập đó."
+        },
+        {
+            "start": 57.2,
+            "next": 60.9,
+            "text": "Đúng mấy câu? Dưới bốn thì xem lại ngày bốn tới sáu nha."
+        },
+        {
+            "start": 61.0,
+            "next": 63.8,
+            "text": "Mai sang a rờ bi ây xi — phân quyền!"
+        }
+    ]
+}

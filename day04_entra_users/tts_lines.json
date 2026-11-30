@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày thứ tư! Vào mảng nặng ký nhất: danh tính.",
+    "En-tra ai đi là dịch vụ quản lý danh tính của Azure.",
+    "Mỗi công ty có một tenant — ngôi nhà danh tính riêng.",
+    "Tenant gắn với domain, ví dụ cờ-tôn-xô chấm ôn mai-cơ-rô-xốp chấm com.",
+    "User nội bộ: nhân viên, tạo trực tiếp trong tenant.",
+    "Guest: người ngoài công ty, mời qua email bằng bi tu bi.",
+    "Guest dùng tài khoản có sẵn của họ để đăng nhập.",
+    "Cùng vào tenant, nhưng nguồn danh tính khác nhau.",
+    "Lab: tạo user mới, chỉ cần tên và username.",
+    "Username dạng user a còng domain — gọi là diu pi en đó.",
+    "Mật khẩu tự sinh, bắt đổi ở lần đăng nhập đầu.",
+    "Gán chức danh, phòng ban — sau này làm dynamic group.",
+    "Exam tip: guest không cần mật khẩu trong tenant của bạn.",
+    "Đề hay hỏi phân biệt user và guest đó nha.",
+    "Mai mình học groups — gom user thông minh.",
+    "Hẹn bạn ngày mai!"
+]

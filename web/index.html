@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AZ-104 · Lộ trình 60 ngày — Học chi tiết từng ngày</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-badge">AZ</div>
+            <div>
+                <div class="brand-title">AZ-104</div>
+                <div class="brand-sub">60 ngày · học chi tiết</div>
+            </div>
+        </div>
+
+        <div class="progress-box">
+            <div class="progress-ring-wrap">
+                <svg viewBox="0 0 80 80" class="ring">
+                    <circle cx="40" cy="40" r="34" class="ring-bg" />
+                    <circle cx="40" cy="40" r="34" class="ring-fg" id="ringFg" />
+                </svg>
+                <div class="ring-label"><span id="doneCount">0</span><small>/60</small></div>
+            </div>
+            <div class="progress-meta">
+                <div class="progress-title">Tiến độ học</div>
+                <div class="progress-sub" id="progressPct">0% hoàn thành</div>
+                <button class="btn-ghost btn-sm" id="resetProgress" title="Xoá toàn bộ đánh dấu">Đặt lại</button>
+            </div>
+        </div>
+
+        <div class="search-wrap">
+            <input type="search" id="searchBox" placeholder="🔍 Tìm chủ đề, lệnh, khái niệm..." autocomplete="off" />
+        </div>
+
+        <nav class="phase-nav" id="phaseNav"><!-- js --></nav>
+
+        <div class="sidebar-foot">
+            <div class="legend">
+                <span><i class="dot dot-lesson"></i> Bài học</span>
+                <span><i class="dot dot-quiz"></i> Quiz</span>
+                <span><i class="dot dot-lab"></i> Lab</span>
+            </div>
+            <div class="src-note">Theo study guide chính thức<br />cập nhật 17/04/2026</div>
+        </div>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="main">
+        <header class="topbar">
+            <button class="btn-icon" id="menuBtn" aria-label="Menu">☰</button>
+            <div class="topbar-title" id="topbarTitle">Tổng quan lộ trình</div>
+            <div class="topbar-actions">
+                <button class="btn-ghost" id="prevDay" title="Ngày trước">←</button>
+                <button class="btn-ghost" id="nextDay" title="Ngày sau">→</button>
+            </div>
+        </header>
+
+        <!-- Overview -->
+        <section id="viewOverview" class="view">
+            <div class="hero">
+                <h1>Chinh phục <span class="grad">AZ-104</span> trong 60 ngày</h1>
+                <p class="hero-sub">Mỗi ngày một chủ đề — kiến thức chi tiết, bảng so sánh, lệnh thực hành, bẫy đề thi
+                    và lab từng bước. Học đến đâu, chắc đến đó.</p>
+                <div class="hero-stats" id="heroStats"><!-- js --></div>
+            </div>
+
+            <div class="exam-card">
+                <h2>📋 Thông tin đề thi</h2>
+                <div class="exam-grid">
+                    <div><b>700/1000</b><span>điểm đậu (scale)</span></div>
+                    <div><b>~55 câu</b><span>trong ~100 phút</span></div>
+                    <div><b>1 năm</b><span>hiệu lực · renew miễn phí</span></div>
+                    <div><b>5 mảng</b><span>skills measured</span></div>
+                </div>
+                <div class="weight-bars" id="weightBars"><!-- js --></div>
+            </div>
+
+            <div class="phase-cards" id="phaseCards"><!-- js --></div>
+
+            <div class="howto">
+                <h2>🧭 Cách dùng web này</h2>
+                <ol>
+                    <li><b>Chọn ngày</b> ở danh sách bên trái (hoặc bấm thẻ giai đoạn) — mỗi ngày là một bài đọc chi
+                        tiết.</li>
+                    <li>Đọc <b>nội dung chính</b> + bảng so sánh, chạy thử <b>lệnh mẫu</b> trong Cloud Shell.</li>
+                    <li>Ghi nhớ <b>⚠ bẫy đề thi</b> — đây là những chỗ đề hay gài.</li>
+                    <li>Làm <b>lab từng bước</b> trên Azure portal của bạn.</li>
+                    <li>Bấm <b>✓ Đánh dấu đã học</b> — tiến độ lưu trong trình duyệt của bạn.</li>
+                    <li>Ngày 🔁 quiz: tự trả lời trước khi bấm xem đáp án.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Day detail -->
+        <section id="viewDay" class="view hidden"><!-- js --></section>
+
+        <!-- Search results -->
+        <section id="viewSearch" class="view hidden"><!-- js --></section>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="data/phase0.js"></script>
+    <script src="data/phase1a.js"></script>
+    <script src="data/phase1b.js"></script>
+    <script src="data/phase2.js"></script>
+    <script src="data/phase3a.js"></script>
+    <script src="data/phase3b.js"></script>
+    <script src="data/phase4.js"></script>
+    <script src="data/phase5.js"></script>
+    <script src="data/phase6.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

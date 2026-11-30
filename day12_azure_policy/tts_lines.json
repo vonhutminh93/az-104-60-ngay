@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày mười hai! Đặt luật cho tổ chức với Azure Policy.",
+    "A rờ bi ây xi quản ai làm được gì. Policy quản được tạo cái gì.",
+    "Ví dụ: cấm tạo vi em đắt tiền, bắt mọi thứ phải có tag.",
+    "Deny: chặn ngay từ đầu — request bị từ chối.",
+    "Audit: cho qua, nhưng ghi sổ lại là vi phạm.",
+    "Append: tự thêm trường còn thiếu, như tag mặc định.",
+    "DeployIfNotExists: thiếu gì thì tự triển khai bù.",
+    "Ví dụ: vi em thiếu agent giám sát? Policy tự cài.",
+    "Initiative: gom nhiều policy thành một bộ luật.",
+    "Gán một initiative thay vì gán lẻ mười policy.",
+    "Đồ cũ vi phạm từ trước? Dùng remediation task.",
+    "Policy quét tài nguyên theo chu kỳ — không chỉ lúc tạo.",
+    "Exam tip: muốn chặn tạo tài nguyên sai thì dùng Deny.",
+    "Audit chỉ ghi nhận, không chặn gì hết nha.",
+    "Mai học locks và tags — khoá chống xoá nhầm.",
+    "Hẹn bạn ngày mai!"
+]

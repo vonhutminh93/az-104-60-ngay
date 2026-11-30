@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày thứ chín! Built-in role không vừa ý? Tự may!",
+    "Ví dụ: chỉ cho khởi động lại vi em, không cho xoá.",
+    "Reader thiếu, Contributor thừa — cần custom role.",
+    "Custom role viết bằng gi-xơn, có ba phần chính.",
+    "Actions: những gì được làm — ví dụ restart vi em.",
+    "NotActions: những gì bị trừ ra khỏi Actions.",
+    "AssignableScopes: nơi role này được đem gán.",
+    "Clone từ role có sẵn rồi sửa — nhanh nhất.",
+    "Giờ tới deny assignment: lệnh cấm cứng.",
+    "An có Contributor — nhưng bị deny xoá storage.",
+    "Kết quả: làm được mọi thứ, trừ xoá storage.",
+    "Deny luôn thắng allow — kể cả Owner bị chặn.",
+    "Exam tip: NotActions không phải lệnh cấm!",
+    "Role khác cấp quyền thì NotActions không chặn được.",
+    "Mai học management groups — cây tổ chức.",
+    "Hẹn bạn ngày mai!"
+]

@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày mười một! Cái thùng bạn đụng mỗi ngày: resource group.",
+    "Mọi tài nguyên Azure phải nằm trong đúng một a rờ gi.",
+    "Gom theo vòng đời: cùng dự án, cùng nhau xoá.",
+    "A rờ gi có location — nhưng đừng hiểu nhầm!",
+    "Location của a rờ gi là nơi lưu mê-ta-đây-ta của nó.",
+    "Tài nguyên bên trong nằm region nào cũng được.",
+    "A rờ gi ở Singapore, vi em ở Nhật? Hoàn toàn hợp lệ.",
+    "Mê-ta-đây-ta là sổ sách, không phải bản thân tài nguyên.",
+    "Move tài nguyên sang a rờ gi khác: được, có điều kiện.",
+    "Cả hai a rờ gi bị khoá ghi trong lúc move.",
+    "Move sang subscription khác cũng được — cùng tenant.",
+    "Xoá a rờ gi là xoá sạch mọi thứ bên trong. Cẩn thận!",
+    "Exam tip: xoá a rờ gi không hỏi lại từng tài nguyên đâu.",
+    "Chống xoá nhầm? Học lock ngày mười ba nha.",
+    "Mai học Azure Policy — luật của tổ chức.",
+    "Hẹn bạn ngày mai!"
+]

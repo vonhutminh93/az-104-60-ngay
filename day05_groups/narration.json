@@ -1,0 +1,90 @@
+{
+    "video_in": "day05.mp4",
+    "video_out": "day05_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Chào bạn, ngày thứ năm! Hôm nay gom user vào nhóm nha."
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "Gán quyền từng người một? Mười người thì được..."
+        },
+        {
+            "start": 9.4,
+            "next": 13.1,
+            "text": "Nhưng một nghìn người thì chịu! Dùng group thôi."
+        },
+        {
+            "start": 13.2,
+            "next": 17.1,
+            "text": "Hai loại group: Security và Microsoft ba sáu lăm."
+        },
+        {
+            "start": 17.2,
+            "next": 21.5,
+            "text": "Security: gán quyền tài nguyên — thi ây dét một trăm linh bốn gặp nhiều."
+        },
+        {
+            "start": 21.6,
+            "next": 26.1,
+            "text": "Microsoft ba sáu lăm: cộng tác — mail, Teams, SharePoint."
+        },
+        {
+            "start": 26.2,
+            "next": 30.1,
+            "text": "Assigned: bạn tự tay thêm từng thành viên."
+        },
+        {
+            "start": 30.2,
+            "next": 33.1,
+            "text": "Dynamic: rule tự hút user vào, khỏi tay ai."
+        },
+        {
+            "start": 33.2,
+            "next": 37.5,
+            "text": "Rule ví dụ: phòng ban bằng xê en tê tê."
+        },
+        {
+            "start": 37.6,
+            "next": 41.9,
+            "text": "User mới vào phòng xê en tê tê — tự động vào nhóm."
+        },
+        {
+            "start": 42.0,
+            "next": 46.3,
+            "text": "Chuyển phòng ban? Tự động rời nhóm luôn."
+        },
+        {
+            "start": 46.4,
+            "next": 51.1,
+            "text": "Dynamic group cần license En-tra ai đi pi oăn đó nha."
+        },
+        {
+            "start": 51.2,
+            "next": 54.9,
+            "text": "Exam tip: gán license theo group cho cả nghìn người."
+        },
+        {
+            "start": 55.0,
+            "next": 57.9,
+            "text": "Sửa một chỗ, cả nhóm hưởng — nhàn hơn nhiều."
+        },
+        {
+            "start": 58.0,
+            "next": 61.1,
+            "text": "Mai mình học license và tự reset mật khẩu."
+        },
+        {
+            "start": 61.2,
+            "next": 63.8,
+            "text": "Hẹn bạn ngày mai!"
+        }
+    ]
+}

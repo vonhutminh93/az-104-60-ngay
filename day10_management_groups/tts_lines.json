@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày thứ mười! Công ty có chục subscription thì quản sao?",
+    "Gán quyền từng cái một? Lại là bài toán cũ.",
+    "Management group gom subscription theo cây.",
+    "Đỉnh cây là root group — của cả tenant.",
+    "Dưới root: các nhánh theo phòng ban, môi trường.",
+    "Lá cây: subscription — và trong đó là resource group.",
+    "Cây sâu tối đa sáu tầng, không tính root và subscription.",
+    "Một subscription chỉ thuộc một nhánh tại một thời điểm.",
+    "Gán policy ở nhánh Production...",
+    "...mọi subscription con tự động hưởng policy đó.",
+    "A rờ bi ây xi cũng vậy: gán một lần, chảy xuống cả nhánh.",
+    "Move subscription sang nhánh khác — quyền đổi theo.",
+    "Exam tip: quyền kế thừa xuống, không đi ngược lên.",
+    "Gán ở subscription thì management group không hưởng.",
+    "Mai học resource group — cái thùng chứa gần gũi nhất.",
+    "Hẹn bạn ngày mai!"
+]

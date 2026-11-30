@@ -1,0 +1,18 @@
+[
+    "Chào bạn, ngày mười ba! Chuyện xoá nhầm và dán nhãn.",
+    "Ai đó bấm xoá nhầm a rờ gi production... toang!",
+    "Owner cũng xoá được — quyền to không ngăn tay nhanh.",
+    "CanNotDelete: sửa được, nhưng cấm xoá.",
+    "ReadOnly: chỉ đọc — không sửa, không xoá.",
+    "Lock đặt ở a rờ gi thì mọi đồ bên trong hưởng.",
+    "Muốn xoá thật? Gỡ lock trước — cần quyền riêng.",
+    "Lock thắng cả Owner — giống deny đó nha.",
+    "Giờ tới tags: nhãn key value dán lên tài nguyên.",
+    "Ví dụ: env bằng prod, team bằng web.",
+    "Lọc theo tag, xem hoá đơn theo tag.",
+    "Tag không kế thừa từ a rờ gi — dùng policy ép.",
+    "Exam tip: ReadOnly chặn cả thêm ổ đĩa.",
+    "Vì thêm đĩa là thao tác ghi — không chỉ chuyện xoá.",
+    "Mai học cost management — giữ ví tiền.",
+    "Hẹn bạn ngày mai!"
+]

@@ -1,0 +1,90 @@
+{
+    "video_in": "day01_az104.mp4",
+    "video_out": "day01_az104_thuyet_minh.mp4",
+    "total": 64.0,
+    "voice": "longanlufeng",
+    "model": "qwen-audio-3.0-tts-plus",
+    "instruction": "Hãy nói bằng tiếng Việt như đang trò chuyện thân mật với bạn bè, giọng nam trẻ trung ấm áp, vui vẻ tự nhiên, tốc độ vừa phải, nhấn nhẹ các con số.",
+    "lines": [
+        {
+            "start": 0.5,
+            "next": 4.9,
+            "text": "Chào bạn! Hôm nay mình bắt đầu hành trình chinh phục ây dét một trăm linh bốn nha!"
+        },
+        {
+            "start": 5.0,
+            "next": 9.3,
+            "text": "Đây là chứng chỉ quản trị viên Azure của Microsoft, hạng associate đó."
+        },
+        {
+            "start": 9.4,
+            "next": 12.9,
+            "text": "Chỉ thi một bài, đủ bảy trăm trên một nghìn điểm là đậu."
+        },
+        {
+            "start": 13.2,
+            "next": 16.9,
+            "text": "Đề thi có năm mảng kiến thức, trọng số khác nhau nha."
+        },
+        {
+            "start": 17.0,
+            "next": 21.3,
+            "text": "Nặng nhất là danh tính quản trị và compute, mỗi mảng tới hai mươi lăm phần trăm."
+        },
+        {
+            "start": 21.4,
+            "next": 26.1,
+            "text": "Tức là cứ bốn câu hỏi thì có một câu rơi vào mỗi mảng này đó, ưu tiên học kỹ nha!"
+        },
+        {
+            "start": 26.2,
+            "next": 30.1,
+            "text": "Lưu trữ và mạng thì mười lăm đến hai mươi phần trăm mỗi mảng."
+        },
+        {
+            "start": 30.2,
+            "next": 32.9,
+            "text": "Giám sát nhẹ nhất, nhưng đừng chủ quan nha."
+        },
+        {
+            "start": 33.2,
+            "next": 37.3,
+            "text": "Lộ trình sáu mươi ngày của tụi mình chia làm sáu giai đoạn."
+        },
+        {
+            "start": 37.4,
+            "next": 41.7,
+            "text": "Mỗi giai đoạn ôm trọn một mảng, học xong là chắc tay luôn."
+        },
+        {
+            "start": 42.0,
+            "next": 46.1,
+            "text": "Mỗi ngày học lý thuyết, rồi làm lab ngay cho nóng."
+        },
+        {
+            "start": 46.2,
+            "next": 50.7,
+            "text": "Tự tay bấm trên portal thì kiến thức mới ngấm lâu, bạn nhớ nha."
+        },
+        {
+            "start": 51.2,
+            "next": 54.7,
+            "text": "Học đến đâu, dạy đến đó, đó là bí quyết của mình."
+        },
+        {
+            "start": 54.8,
+            "next": 57.9,
+            "text": "Giải thích được cho người khác mới là hiểu thật sự."
+        },
+        {
+            "start": 58.0,
+            "next": 61.1,
+            "text": "Mai tụi mình học cloud cơ bản nha."
+        },
+        {
+            "start": 61.2,
+            "next": 63.8,
+            "text": "Hẹn bạn ngày mai!"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; background: #101418; overflow: hidden;
+  font-family: "Segoe UI", "Be Vietnam Pro", Arial, sans-serif; }
+.stage-wrap { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; }
+#stage { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16));
+  display: block; background: #f3efe4; box-shadow: 0 10px 60px rgba(0,0,0,.55); }
