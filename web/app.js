@@ -384,6 +384,14 @@ $('#resetProgress').addEventListener('click', () => {
 $('.brand').addEventListener('click', openOverview);
 $('.brand').style.cursor = 'pointer';
 
+// banner disclaimer: ẩn nếu người dùng đã đóng trước đó (nhớ lựa chọn)
+const banner = $('#disclaimerBanner');
+try { if (localStorage.getItem('az104_disclaimer_closed') === '1' && banner) banner.style.display = 'none'; } catch (e) { }
+$('#disclaimerClose')?.addEventListener('click', () => {
+    if (banner) banner.style.display = 'none';
+    try { localStorage.setItem('az104_disclaimer_closed', '1'); } catch (e) { }
+});
+
 buildNav();
 refreshProgress();
 buildOverview();

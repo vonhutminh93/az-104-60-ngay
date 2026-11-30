@@ -1,4 +1,5 @@
 @charset "UTF-8";
+
 /* ===== AZ-104 · 60 ngày — dark dashboard ===== */
 :root {
     --bg: #0b1220;
@@ -414,6 +415,83 @@ code {
     max-width: none;
     margin: 0;
     padding: 30px 44px 90px;
+}
+
+/* ===== disclaimer ===== */
+.disclaimer-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 44px;
+    background: linear-gradient(90deg, rgba(255, 180, 84, .14), rgba(255, 180, 84, .05));
+    border-bottom: 1px solid rgba(255, 180, 84, .35);
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #f0dcb8;
+}
+
+.disclaimer-banner .db-ico {
+    flex: none;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.disclaimer-banner .db-text {
+    flex: 1;
+}
+
+.disclaimer-banner b {
+    color: var(--amber);
+}
+
+.disclaimer-banner a {
+    color: #ffd08a;
+    text-decoration: underline;
+}
+
+.db-close {
+    flex: none;
+    background: none;
+    border: 1px solid rgba(255, 180, 84, .4);
+    color: var(--amber);
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1;
+}
+
+.db-close:hover {
+    background: rgba(255, 180, 84, .18);
+}
+
+.site-disclaimer {
+    margin: 40px 44px 0;
+    padding: 20px 24px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--amber);
+    border-radius: 14px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--dim);
+}
+
+.site-disclaimer p {
+    margin-bottom: 9px;
+}
+
+.site-disclaimer p:last-child {
+    margin-bottom: 0;
+}
+
+.site-disclaimer b {
+    color: var(--ink);
+}
+
+.site-disclaimer a {
+    color: var(--cyan);
 }
 
 /* ===== overview ===== */
@@ -880,6 +958,7 @@ pre.cmd {
     border-left: 3px solid var(--purple);
     border-radius: 0 10px 10px 0;
 }
+
 .lab-task {
     border: 1px solid var(--line);
     border-radius: 13px;
@@ -887,6 +966,7 @@ pre.cmd {
     margin-bottom: 14px;
     overflow: hidden;
 }
+
 .lab-task-head {
     display: flex;
     align-items: flex-start;
@@ -895,6 +975,7 @@ pre.cmd {
     background: var(--panel2);
     border-bottom: 1px solid var(--line);
 }
+
 .lab-task-num {
     flex: none;
     width: 27px;
@@ -906,10 +987,30 @@ pre.cmd {
     color: #081018;
     font: 800 13px var(--mono);
 }
-.lab-task-title { flex: 1; font-weight: 700; font-size: 15.5px; }
-.lab-task-time { flex: none; font: 700 11.5px var(--mono); color: var(--faint); padding-top: 3px; }
-.lab-task-body { padding: 14px 16px 16px; }
-.lab-task-body > p { color: #c9d7ea; font-size: 14px; margin-bottom: 10px; }
+
+.lab-task-title {
+    flex: 1;
+    font-weight: 700;
+    font-size: 15.5px;
+}
+
+.lab-task-time {
+    flex: none;
+    font: 700 11.5px var(--mono);
+    color: var(--faint);
+    padding-top: 3px;
+}
+
+.lab-task-body {
+    padding: 14px 16px 16px;
+}
+
+.lab-task-body>p {
+    color: #c9d7ea;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
 .lab-sub {
     font: 800 11.5px var(--font);
     letter-spacing: .6px;
@@ -917,20 +1018,32 @@ pre.cmd {
     color: var(--faint);
     margin: 14px 0 7px;
 }
-.lab-sub:first-child { margin-top: 0; }
-.lab-do { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+
+.lab-sub:first-child {
+    margin-top: 0;
+}
+
+.lab-do {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
 .lab-do li {
     padding-left: 22px;
     position: relative;
     color: #c9d7ea;
     font-size: 14px;
 }
+
 .lab-do li::before {
     content: "▸";
     position: absolute;
     left: 4px;
     color: var(--cyan);
 }
+
 .lab-expect {
     margin-top: 12px;
     padding: 11px 14px;
@@ -940,7 +1053,15 @@ pre.cmd {
     font-size: 13.5px;
     color: #c9e8d8;
 }
-.lab-expect b { color: var(--green); font-size: 12px; letter-spacing: .5px; display: block; margin-bottom: 4px; }
+
+.lab-expect b {
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: .5px;
+    display: block;
+    margin-bottom: 4px;
+}
+
 .lab-warn {
     margin-top: 10px;
     padding: 10px 14px;
@@ -950,15 +1071,31 @@ pre.cmd {
     font-size: 13.5px;
     color: #e8d9c0;
 }
-.lab-warn b { color: var(--amber); font-size: 12px; letter-spacing: .5px; display: block; margin-bottom: 4px; }
+
+.lab-warn b {
+    color: var(--amber);
+    font-size: 12px;
+    letter-spacing: .5px;
+    display: block;
+    margin-bottom: 4px;
+}
+
 .lab-cmd {
     display: flex;
     align-items: center;
     gap: 8px;
     margin: 8px 0 4px;
 }
-.lab-cmd-name { font: 700 12px var(--font); color: var(--dim); }
-.lab-cmd .cmd-copy { margin-left: auto; }
+
+.lab-cmd-name {
+    font: 700 12px var(--font);
+    color: var(--dim);
+}
+
+.lab-cmd .cmd-copy {
+    margin-left: auto;
+}
+
 pre.lab-code {
     background: #0a101d;
     border: 1px solid var(--line);
@@ -970,6 +1107,7 @@ pre.lab-code {
     scrollbar-width: thin;
     margin-bottom: 6px;
 }
+
 .lab-cleanup {
     margin-top: 16px;
     padding: 13px 16px;
@@ -977,6 +1115,7 @@ pre.lab-code {
     border: 1px solid rgba(255, 107, 107, .3);
     border-radius: 12px;
 }
+
 .lab-cleanup h4 {
     color: var(--red);
     font-size: 13.5px;
@@ -984,7 +1123,16 @@ pre.lab-code {
     text-transform: uppercase;
     margin-bottom: 8px;
 }
-.lab-cleanup ol { padding-left: 22px; color: #e6c9c9; font-size: 13.5px; display: flex; flex-direction: column; gap: 5px; }
+
+.lab-cleanup ol {
+    padding-left: 22px;
+    color: #e6c9c9;
+    font-size: 13.5px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
 .lab-progress-hint {
     font-size: 12.5px;
     color: var(--faint);
@@ -993,6 +1141,7 @@ pre.lab-code {
     align-items: center;
     gap: 8px;
 }
+
 .lab-check {
     display: flex;
     align-items: flex-start;
@@ -1007,9 +1156,22 @@ pre.lab-code {
     color: #c9d7ea;
     transition: border-color .12s;
 }
-.lab-check:hover { border-color: var(--green); }
-.lab-check input { margin-top: 3px; accent-color: var(--green); cursor: pointer; }
-.lab-check.checked { color: var(--faint); text-decoration: line-through; border-color: rgba(61, 220, 151, .4); }
+
+.lab-check:hover {
+    border-color: var(--green);
+}
+
+.lab-check input {
+    margin-top: 3px;
+    accent-color: var(--green);
+    cursor: pointer;
+}
+
+.lab-check.checked {
+    color: var(--faint);
+    text-decoration: line-through;
+    border-color: rgba(61, 220, 151, .4);
+}
 
 .links-list {
     list-style: none;
@@ -1212,6 +1374,17 @@ pre.lab-code {
 
     .view {
         padding: 20px 16px 70px;
+    }
+
+    .disclaimer-banner {
+        padding: 11px 16px;
+        font-size: 12.5px;
+    }
+
+    .site-disclaimer {
+        margin: 24px 16px 0;
+        padding: 16px 18px;
+        font-size: 12px;
     }
 
     .hero h1 {

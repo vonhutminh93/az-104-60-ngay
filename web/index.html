@@ -48,11 +48,22 @@
                 <span><i class="dot dot-lab"></i> Lab</span>
             </div>
             <div class="src-note">Theo study guide chính thức<br />cập nhật 17/04/2026</div>
+            <div class="src-note" style="margin-top:6px;color:var(--amber)">⚠️ Ghi chú cá nhân — chỉ tham khảo,<br />
+                không liên kết với Microsoft.</div>
         </div>
     </aside>
 
     <!-- ===== MAIN ===== -->
     <main class="main">
+        <div class="disclaimer-banner" id="disclaimerBanner" role="note">
+            <span class="db-ico">⚠️</span>
+            <span class="db-text"><b>Web ghi chú cá nhân — chỉ mang tính tham khảo.</b> Đây là tài liệu tự học
+                AZ-104 của một cá nhân, <b>không liên kết, bảo trợ hay được phê duyệt bởi Microsoft</b>. Nội dung có
+                thể thiếu sót hoặc lỗi thời so với thực tế — hãy luôn đối chiếu
+                <a href="https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-104"
+                    target="_blank" rel="noopener noreferrer">study guide chính thức</a>.</span>
+            <button class="db-close" id="disclaimerClose" title="Đóng thông báo" aria-label="Đóng">✕</button>
+        </div>
         <header class="topbar">
             <button class="btn-icon" id="menuBtn" aria-label="Menu">☰</button>
             <div class="topbar-title" id="topbarTitle">Tổng quan lộ trình</div>
@@ -103,6 +114,19 @@
 
         <!-- Search results -->
         <section id="viewSearch" class="view hidden"><!-- js --></section>
+
+        <footer class="site-disclaimer">
+            <p><b>⚠️ Tuyên bố miễn trừ trách nhiệm (Disclaimer)</b></p>
+            <p>Website này được lập và duy trì cho <b>mục đích học tập cá nhân</b>, tổng hợp lại ghi chú quá trình
+                ôn thi chứng chỉ AZ-104. Toàn bộ nội dung <b>chỉ để tham khảo</b>, không phải tài liệu chính thức và
+                <b>không được bảo trợ, phê duyệt hay liên kết với Microsoft</b>. "Microsoft", "Azure", "Microsoft
+                Entra", "AZ-104" và các tên sản phẩm là thương hiệu của Microsoft Corporation.</p>
+            <p>Thông tin có thể không chính xác, chưa cập nhật hoặc khác với hành vi thực tế của dịch vụ. Người dùng
+                <b>tự chịu trách nhiệm</b> khi áp dụng (bao gồm chi phí phát sinh trên Azure). Luôn tra cứu
+                <a href="https://learn.microsoft.com/credentials/certifications/resources/study-guides/az-104"
+                    target="_blank" rel="noopener noreferrer">tài liệu chính thức của Microsoft Learn</a> trước khi ra
+                quyết định.</p>
+        </footer>
     </main>
 
     <div class="overlay" id="overlay"></div>
