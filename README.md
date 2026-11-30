@@ -72,8 +72,13 @@ node ~/.copilot/skills/canvas-video/scripts/record.js --dir day01_az104_overview
 
 ## 🌐 Web học tập chi tiết (`web/`)
 
+**🔗 Online: <https://vonhutminh93.github.io/az-104-60-ngay/>** — mở bằng 4G/mobile được luôn.
+
+Repo GitHub: <https://github.com/vonhutminh93/az-104-60-ngay> (public)
+→ mỗi lần `git push` là GitHub Actions tự deploy lại web (workflow `.github/workflows/pages.yml`).
+
 Toàn bộ 60 ngày được viết thành **kiến thức đọc được** (không phải video/animation)
-trong một web tĩnh tiếng Việt: `web/index.html` (mở bằng trình duyệt là chạy, không cần server).
+trong một web tĩnh tiếng Việt: `web/index.html` (chạy offline, không cần server).
 
 - **60 bài học chi tiết**: mục tiêu → nội dung + bảng so sánh → lệnh/cấu hình mẫu (copy 1 chạm)
   → ⚠ bẫy đề thi → lab từng bước → link Microsoft Learn
